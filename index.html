@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Emirati Runner 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <div id="hud">
+    <div class="pill"><span>LEVEL</span><b id="level">1</b></div>
+    <div class="pill"><span>COINS</span><b id="coins">0</b></div>
+    <div class="pill"><span>DISTANCE</span><b id="distance">0 m</b></div>
+    <button id="pause" aria-label="Pause">Ⅱ</button>
+  </div>
+  <div id="message">
+    <h1>EMIRATI RUNNER 3D</h1>
+    <p>Collect coins • Dodge obstacles • Reach the finish</p>
+    <button id="start">START GAME</button>
+    <small>Keyboard: ← → move · ↑ / Space jump · ↓ slide</small>
+  </div>
+  <div id="levelToast"></div>
+  <div id="touchControls">
+    <button data-action="left">◀</button><button data-action="jump">▲</button>
+    <button data-action="slide">▼</button><button data-action="right">▶</button>
+  </div>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
