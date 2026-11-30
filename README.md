@@ -1,29 +1,35 @@
-# Emirati Runner 3D
+# Emirati Runner 3D — Coin Quest
 
-A browser-based 3D endless-runner prototype with three progressive stages, coin collection, lane switching, jumping, sliding, obstacles, score HUD, keyboard controls and mobile touch controls.
+A browser-playable 3D runner featuring an Emirati student character in a white kandura and ghutra, animated running limbs, UAE-inspired environments, coin collection, obstacles, jumping, sliding, and three coin-gated levels.
+
+## Exact level conditions
+- Level 1: collect **10 coins** to unlock Level 2.
+- Level 2: collect **20 coins** to unlock Level 3.
+- Level 3: collect **30 coins** to win the game.
+
+The level coin counter resets when a new level begins. Total coins remain visible.
 
 ## Run locally
-Because this project uses JavaScript modules, serve it from a local web server (do not open `index.html` directly).
-
-**Python**
+The game loads Three.js from jsDelivr, so an internet connection is required.
+Run a local web server in this folder:
 ```bash
 python -m http.server 8000
 ```
-Then open `http://localhost:8000`.
+Open `http://localhost:8000`.
 
 ## Publish on GitHub Pages
-1. Create a new GitHub repository.
-2. Upload all files in this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-6. Open the published Pages URL after deployment completes.
+1. Create a GitHub repository.
+2. Extract this ZIP and upload `index.html`, `style.css`, `game.js`, and `README.md` to the repository root.
+3. Go to **Settings → Pages**.
+4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+5. Open the GitHub Pages URL after deployment.
 
 ## Controls
-- Desktop: Left/Right arrows or A/D to change lanes; Up/Space/W to jump; Down/S to slide.
-- Mobile: use the four on-screen buttons.
-- Pause: top-right button.
+- Left / Right arrows or A / D: change lanes
+- Up / Space / W: jump
+- Down / S: slide
+- Mobile: use on-screen arrow and action buttons
+- Pause: top-right button
 
-## Notes
-- Three.js is loaded from jsDelivr, so an internet connection is required.
-- This is a playable starter game, not a finished commercial game. Art, sound, character animation, collision tuning and level design can be expanded.
+## Important
+This is an original playable 3D browser-game starter project. The student character is assembled from animated 3D meshes rather than a flat image or a licensed scanned character model. It is not a photorealistic AAA game; higher-fidelity custom character models, sound, voice, and professionally authored level art can be added in future versions.
