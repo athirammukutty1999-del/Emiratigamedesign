@@ -1,38 +1,8 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Emirati Runner 3D — Coin Quest</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div id="game">
-  <div id="hud">
-    <div class="hudbox"><small>LEVEL</small><strong id="level">1 / 3</strong></div>
-    <div class="hudbox coinbox"><small>LEVEL COINS</small><strong><span id="coins">0</span> <i>/</i> <span id="target">10</span></strong></div>
-    <div class="hudbox"><small>TOTAL COINS</small><strong id="total">0</strong></div>
-    <button id="pause" aria-label="Pause">Ⅱ</button>
-  </div>
-  <div id="progress"><div id="progressFill"></div></div>
-  <div id="centerMessage"></div>
-  <div id="overlay">
-    <div class="panel">
-      <div class="eyebrow">UAE • 3D ENDLESS RUNNER</div>
-      <h1 id="overlayTitle">EMIRATI<br><em>COIN QUEST</em></h1>
-      <p id="overlayText">Run through three exciting UAE-inspired worlds. Collect every coin target and avoid the obstacles!</p>
-      <div class="levelrules">
-        <span>LEVEL 1 <b>10 coins</b></span><span>LEVEL 2 <b>20 coins</b></span><span>LEVEL 3 <b>30 coins</b></span>
-      </div>
-      <button id="start">START RUN</button>
-      <small>Desktop: ← → move · Space / ↑ jump · ↓ slide<br>Mobile: use the controls below</small>
-    </div>
-  </div>
-  <div id="touchControls">
-    <button data-action="left">◀</button><button data-action="jump">▲</button>
-    <button data-action="slide">▼</button><button data-action="right">▶</button>
-  </div>
-</div>
-<script type="module" src="game.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Emirati City Quest 3D</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+ <div id="hud"><div class="glass"><small>MISSION</small><b id="mission">DESERT DISTRICT</b></div><div class="glass"><small>LEVEL COINS</small><b><span id="coins">0</span> / <span id="goal">10</span></b></div><div class="glass"><small>TOTAL</small><b id="total">0</b></div><button id="pause">Ⅱ</button></div>
+ <div id="objective">Collect 10 coins to unlock the next district</div>
+ <div id="overlay"><section><div class="tag">UAE OPEN-WORLD RUNNER</div><h1 id="title">EMIRATI<br><em>CITY QUEST</em></h1><p id="desc">Explore a Dubai-inspired city in third-person view. Collect coins, avoid traffic barriers and complete all three missions.</p><div class="goals"><span>MISSION 01<b>10 coins</b></span><span>MISSION 02<b>20 coins</b></span><span>MISSION 03<b>30 coins</b></span></div><button id="start">ENTER THE CITY</button><small>WASD / Arrow keys to move · Space to jump · Shift to sprint<br>Mobile: use the on-screen controls</small></section></div>
+ <div id="mobile"><button data-k="left">◀</button><button data-k="forward">▲</button><button data-k="jump">JUMP</button><button data-k="right">▶</button></div>
+</div><script type="module" src="game.js"></script></body></html>

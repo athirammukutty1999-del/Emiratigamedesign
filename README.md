@@ -1,35 +1,25 @@
-# Emirati Runner 3D — Coin Quest
+# Emirati City Quest 3D
 
-A browser-playable 3D runner featuring an Emirati student character in a white kandura and ghutra, animated running limbs, UAE-inspired environments, coin collection, obstacles, jumping, sliding, and three coin-gated levels.
+Third-person, Dubai-inspired city runner with a behind-the-player camera, Emirati-style student avatar fallback, city blocks, roads, palms, street lamps, coin missions, obstacles and mobile controls.
 
-## Exact level conditions
-- Level 1: collect **10 coins** to unlock Level 2.
-- Level 2: collect **20 coins** to unlock Level 3.
-- Level 3: collect **30 coins** to win the game.
+## Mission progression
+- Mission 1 / Desert District: collect 10 coins.
+- Mission 2 / Old Dubai: collect 20 coins.
+- Mission 3 / Downtown UAE: collect 30 coins.
+Collecting the target unlocks the next mission. Complete mission 3 to win.
 
-The level coin counter resets when a new level begins. Total coins remain visible.
-
-## Run locally
-The game loads Three.js from jsDelivr, so an internet connection is required.
-Run a local web server in this folder:
+## Run
+Requires internet for Three.js CDN:
 ```bash
 python -m http.server 8000
 ```
-Open `http://localhost:8000`.
+Open http://localhost:8000
 
-## Publish on GitHub Pages
-1. Create a GitHub repository.
-2. Extract this ZIP and upload `index.html`, `style.css`, `game.js`, and `README.md` to the repository root.
-3. Go to **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. Open the GitHub Pages URL after deployment.
+## GitHub Pages
+Upload the files to the repository root, then Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
 
 ## Controls
-- Left / Right arrows or A / D: change lanes
-- Up / Space / W: jump
-- Down / S: slide
-- Mobile: use on-screen arrow and action buttons
-- Pause: top-right button
+WASD or arrow keys to steer/move, Space to jump, Shift to sprint. Touch controls are included.
 
-## Important
-This is an original playable 3D browser-game starter project. The student character is assembled from animated 3D meshes rather than a flat image or a licensed scanned character model. It is not a photorealistic AAA game; higher-fidelity custom character models, sound, voice, and professionally authored level art can be added in future versions.
+## Asset and realism note
+The included Emirati outfit is a procedural 3D fallback, not a photorealistic scanned character. For a truly realistic character and animation, add a properly licensed GLB/FBX Emirati student model with a rigged run cycle. The included avatar is a procedural placeholder, not a photorealistic human model. This is a playable prototype, not a finished AAA open-world game.
